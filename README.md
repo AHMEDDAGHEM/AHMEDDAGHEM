@@ -113,6 +113,57 @@ Practical work in encryption, network infrastructure, and MikroTik hotspot syste
 
 ---
 
+
+---
+
+## 02.5 / EXTENDED PROJECT ARCHIVE
+
+Additional repositories, academic systems, and engineering work.
+مستودعات وأعمال أكاديمية وتقنية إضافية، إلى جانب المشاريع المختارة أعلاه.
+
+<details>
+<summary><b>06 — Student & Academic Systems</b> &nbsp; <code>DESKTOP / DATABASES</code></summary>
+
+- [StudentDB — C# WinForms](https://github.com/AHMEDDAGHEM/StudentDB-WinForms): student, course, enrollment, audit-log, and reporting management with Oracle connectivity.
+- [Student Management — C++ / C#](https://github.com/AHMEDDAGHEM/StudentManagement-Cpp-CSharp): data structures and algorithms in C++, integrated with a C# desktop interface.
+- **University Student Services:** academic system concept covering course registration, fees, schedules, results, and student requests using Oracle 11g.
+- **Satr Tech Project Management System:** requirements analysis, project workflows, and UML modelling.
+
+</details>
+
+<details>
+<summary><b>07 — Automation & Developer Tools</b> &nbsp; <code>PYTHON / WEB</code></summary>
+
+- [Telegram Quiz Bot](https://github.com/AHMEDDAGHEM/bot): turns formatted text questions into interactive Telegram quizzes using polls.
+- [Arabic Passcode Converter](https://github.com/AHMEDDAGHEM/arabic-passcode-converter): browser-based Arabic/English keyboard and passcode conversion utility. [Open live tool](https://ahmeddaghem.github.io/arabic-passcode-converter/).
+- [ADV-BOT](https://github.com/AHMEDDAGHEM/ADV-BOT): public repository.
+- [web](https://github.com/AHMEDDAGHEM/web): public repository.
+
+</details>
+
+<details>
+<summary><b>08 — Business Platforms & Infrastructure</b> &nbsp; <code>PRIVATE REPOSITORIES</code></summary>
+
+Private repositories included in the portfolio without exposing their source code:
+
+- **Bariq / Hulool & Tamayuz** — business web platform work.
+- **Emtiaz Glass** — private project repository.
+- **Diagnostic RIF** — private project repository.
+- **Al-Oustoura Hotspot** — MikroTik hotspot portal and offline-ready assets.
+- **Al-Ghanimi** and **Shatha Al-Ghaid** — live business websites linked in the featured projects section.
+
+</details>
+
+<details>
+<summary><b>09 — Academic Research & Concepts</b> &nbsp; <code>PROTOTYPE / PROPOSED</code></summary>
+
+- **AI Anti-Jamming Drone:** proposed graduation-project direction combining autonomous flight, computer vision, and simulation with Gazebo / ROS / PX4.
+- **SignVerse 3D:** academic sign-language recognition and translation project using computer vision and machine learning.
+
+<sub>Proposed concepts are labelled separately from implemented software. · الأفكار المقترحة مميزة عن المشاريع المنفذة.</sub>
+
+</details>
+
 <a id="toolkit"></a>
 ## 03 / TOOLKIT
 
