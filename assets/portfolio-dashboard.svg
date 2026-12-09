@@ -1,25 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Ahmed Yaseen — Software Developer and Security Researcher</title>
-<desc id="desc">Dark charcoal and emerald banner with a terminal-inspired identity and bilingual tagline.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">AHMEDDAGHEM — Cyber Engineering</title>
+<desc id="desc">Emerald green cyber terminal banner for Ahmed Yaseen, software developer, security researcher and network engineer.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070B09"/><stop offset="1" stop-color="#101B14"/></linearGradient>
-  <linearGradient id="emerald"><stop stop-color="#00C978"/><stop offset="1" stop-color="#8BFFC0"/></linearGradient>
-  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#1B5638" stroke-opacity=".25"/></pattern>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050907"/><stop offset=".55" stop-color="#09180F"/><stop offset="1" stop-color="#030806"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#00C978"/><stop offset="1" stop-color="#9BFFC5"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#1B5638" stroke-opacity=".22"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
 </defs>
-<rect width="1200" height="300" rx="22" fill="url(#bg)"/>
-<rect width="1200" height="300" rx="22" fill="url(#grid)"/>
-<rect x="2" y="2" width="1196" height="296" rx="20" fill="none" stroke="#17623A" stroke-width="2"/>
-<circle cx="1040" cy="130" r="185" fill="#00D878" opacity=".06"/>
-<rect x="48" y="48" width="8" height="204" rx="4" fill="url(#emerald)"/>
-<text x="88" y="103" fill="#E9FFF2" font-family="Arial,sans-serif" font-size="52" font-weight="700">AHMED <tspan fill="#35E88A">YASEEN</tspan></text>
-<text x="91" y="151" fill="#D5E9DC" font-family="Arial,sans-serif" font-size="23">Software Developer  ·  Security Researcher  ·  Network Engineer</text>
-<text x="91" y="190" fill="#A9D7BA" font-family="Arial,sans-serif" font-size="21">مطور برمجيات  ·  باحث أمني  ·  مهندس شبكات</text>
-<g transform="translate(875 72)" font-family="monospace">
-  <rect width="270" height="154" rx="14" fill="#07140C" stroke="#1D7043"/>
-  <circle cx="22" cy="22" r="5" fill="#FF6B6B"/><circle cx="42" cy="22" r="5" fill="#FFD166"/><circle cx="62" cy="22" r="5" fill="#37D98B"/>
-  <text x="22" y="62" fill="#52F09A" font-size="15">&gt; whoami</text>
-  <text x="22" y="88" fill="#E1F5E8" font-size="16">Ahmed Yaseen</text>
-  <text x="22" y="119" fill="#52F09A" font-size="15">&gt; focus: software / systems</text>
+<rect width="1200" height="330" rx="20" fill="url(#bg)"/>
+<rect width="1200" height="330" rx="20" fill="url(#grid)"/>
+<rect x="2" y="2" width="1196" height="326" rx="18" fill="none" stroke="#17623A" stroke-width="2"/>
+<circle cx="1050" cy="140" r="180" fill="#00D878" opacity=".07" filter="url(#glow)"/>
+<rect x="42" y="42" width="7" height="246" rx="3" fill="url(#edge)"/>
+<text x="78" y="94" fill="#E9FFF2" font-family="monospace" font-size="17" letter-spacing="3">USER PROFILE / 001</text>
+<text x="78" y="158" fill="#F0FFF5" font-family="Arial,sans-serif" font-size="58" font-weight="700">AHMED <tspan fill="#42E98B">YASEEN</tspan></text>
+<text x="80" y="202" fill="#C7E6D2" font-family="Arial,sans-serif" font-size="22">Software Developer  ·  Security Researcher  ·  Network Engineer</text>
+<text x="80" y="239" fill="#9ED7B4" font-family="Arial,sans-serif" font-size="20">مطور برمجيات  ·  باحث أمني  ·  مهندس شبكات</text>
+<text x="80" y="286" fill="#42E98B" font-family="monospace" font-size="15" letter-spacing="2">[ BUILD ]  [ ANALYZE ]  [ SECURE ]</text>
+<g transform="translate(855 62)" font-family="monospace">
+ <rect width="290" height="205" rx="13" fill="#06110A" stroke="#237447" stroke-width="1.5"/>
+ <path d="M0 42H290" stroke="#237447"/>
+ <circle cx="22" cy="21" r="5" fill="#F16D70"/><circle cx="42" cy="21" r="5" fill="#F5C65E"/><circle cx="62" cy="21" r="5" fill="#42E98B"/>
+ <text x="22" y="75" fill="#42E98B" font-size="15">$ whoami</text>
+ <text x="22" y="102" fill="#E3F6E9" font-size="16">AHMEDDAGHEM</text>
+ <text x="22" y="139" fill="#42E98B" font-size="15">$ focus --list</text>
+ <text x="22" y="166" fill="#B8DCC5" font-size="14">software / security</text>
+ <text x="22" y="187" fill="#B8DCC5" font-size="14">networks / automation</text>
 </g>
-<text x="91" y="245" fill="#68C98F" font-family="monospace" font-size="15" letter-spacing="2">BUILD  /  ANALYZE  /  IMPROVE</text>
 </svg>
