@@ -72,7 +72,7 @@ A curated view of practical work across web engineering, network systems, data p
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/AHMEDDAGHEM/SignVerse-3D"><img src="./assets/projects/signverse.svg" width="100%" alt="SignVerse 3D project card"/></a>
+      <img src="./assets/projects/signverse.svg" width="100%" alt="SignVerse 3D project card"/>
       **SignVerse 3D**<br/>
       Arabic and Yemeni sign-language translation research with computer vision and a 3D avatar.<br/>
       <sub>Academic project · Source repository is private</sub>
@@ -124,7 +124,7 @@ A curated view of practical work across web engineering, network systems, data p
       <sub>Next.js · TypeScript · PostgreSQL · Prisma</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/AHMEDDAGHEM/al-oustoura-hotspot"><img src="./assets/projects/hotspot.svg" width="100%" alt="MikroTik hotspot project card"/></a>
+      <img src="./assets/projects/hotspot.svg" width="100%" alt="MikroTik hotspot project card"/>
       **Al-Oustoura Hotspot**<br/>
       Configurable MikroTik portal with offline assets and subscriber workflows.<br/>
       <sub>RouterOS · HTML · CSS · JavaScript</sub>
@@ -135,7 +135,7 @@ A curated view of practical work across web engineering, network systems, data p
 ## 05 / ADDITIONAL WORK
 
 - [C++ OpenSSL AES](https://github.com/AHMEDDAGHEM/Cpp-OpenSSL-AES) — practical AES encryption and decryption example using OpenSSL.
-- [Hulool & Tamayuz](https://github.com/AHMEDDAGHEM/bariq-facade-cleaning) — business website and admin platform for facade-cleaning services; source repository is private.
+- **Hulool & Tamayuz** — business website and admin platform for facade-cleaning services; source repository is private.
 - [Telegram Quiz Bot](https://github.com/AHMEDDAGHEM/bot) — converts formatted questions into interactive Telegram quizzes.
 - [More repositories](https://github.com/AHMEDDAGHEM?tab=repositories) — explore the rest of my work.
 
