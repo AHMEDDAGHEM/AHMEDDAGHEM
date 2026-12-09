@@ -1,94 +1,146 @@
-<!-- AHMEDDAGHEM | Custom Cyber Profile -->
+<!--
+  AHMEDDAGHEM — Profile README
+  Visual identity: Cyber / Emerald / Engineering
+-->
 
 <div align="center">
-  <img src="./assets/profile-hero.svg" width="100%" alt="Ahmed Alqubati — Web Engineering, Reverse Engineering and Network Systems" />
+  <img src="./assets/profile-hero.svg" width="100%" alt="Ahmed Alqubati — Engineering Portfolio" />
 </div>
+
+<div align="center">
+  <a href="https://github.com/AHMEDDAGHEM">GitHub</a>
+  &nbsp;•&nbsp;
+  <a href="https://alghanimiclean.com">Al-Ghanimi Live</a>
+  &nbsp;•&nbsp;
+  <a href="https://www.shathaclean.com">Shatha Al-Ghaid Live</a>
+</div>
+
+<br/>
 
 <table>
   <tr>
-    <td width="30%" valign="top">
-      <div align="center">
-        <img src="https://avatars.githubusercontent.com/u/209968753?v=4" width="170" alt="Ahmed Alqubati profile avatar" />
-        <h3>Ahmed Alqubati</h3>
-        <code>@AHMEDDAGHEM</code>
-        <p>ICT Student · Software Developer</p>
-      </div>
-      <hr/>
-      <b>FOCUS AREAS</b>
-      <ul>
-        <li>Web & Full-Stack Engineering</li>
-        <li>Reverse Engineering</li>
-        <li>Android Research</li>
-        <li>Network Engineering</li>
-        <li>Applied Computer Vision</li>
-      </ul>
-      <hr/>
-      <b>QUICK LINKS</b>
-      <ul>
-        <li><a href="https://github.com/AHMEDDAGHEM">GitHub Profile</a></li>
-        <li><a href="https://alghanimiclean.com">Al-Ghanimi · Live</a></li>
-        <li><a href="https://www.shathaclean.com">Shatha Al-Ghaid · Live</a></li>
-      </ul>
+    <td width="34%" valign="top">
+      <h3>01 / PROFILE</h3>
+      **ICT Student · Software Developer**
+
+      I build web platforms and practical software systems, explore application internals, and work with network infrastructure.
+
+      <br/>
+
+      **Primary areas**
+      - Web & Full-Stack Engineering
+      - Reverse Engineering
+      - Android Research
+      - Network Engineering
+      - Data & Applied Research
+
+      <br/>
+
+      **Approach**
+
+      <code>Build with intent.</code><br/>
+      <code>Understand the system.</code><br/>
+      <code>Make it useful.</code>
     </td>
-    <td width="70%" valign="top">
-      <h3><code>01 / ABOUT</code></h3>
-      I build web applications and practical software systems, with an interest in how platforms work beneath the interface. My work spans frontend experiences, backend services, databases, Android investigation, and network infrastructure.
-      <blockquote><i>Build with intent. Understand the system. Make it useful.</i></blockquote>
-      <h3><code>02 / SELECTED WORK</code></h3>
-      <table>
-        <tr>
-          <td width="50%" valign="top">
-            <b><a href="https://alghanimiclean.com">AL-GHANIMI</a></b><br/>
-            <sub>LIVE WEB PLATFORM</sub><br/><br/>
-            Business website with service-focused pages, CMS workflows, database-backed features, and technical SEO.
-            <br/><br/><sub>Next.js · TypeScript · PostgreSQL · Prisma</sub>
-          </td>
-          <td width="50%" valign="top">
-            <b><a href="https://www.shathaclean.com">SHATHA AL-GHAID</a></b><br/>
-            <sub>LIVE WEB PLATFORM</sub><br/><br/>
-            Responsive business platform with structured service content and administrative workflows.
-            <br/><br/><sub>Next.js · TypeScript · PostgreSQL · Prisma</sub>
-          </td>
-        </tr>
-        <tr>
-          <td width="50%" valign="top">
-            <b><a href="https://github.com/AHMEDDAGHEM/al-oustoura-hotspot">AL-OUSTOURA HOTSPOT</a></b><br/>
-            <sub>NETWORK TOOLING</sub><br/><br/>
-            Configurable MikroTik hotspot portal designed for offline assets and network integration.
-            <br/><br/><sub>MikroTik · RouterOS · Web</sub>
-          </td>
-          <td width="50%" valign="top">
-            <b><a href="https://github.com/AHMEDDAGHEM/bot">TELEGRAM QUIZ BOT</a></b><br/>
-            <sub>PYTHON PROJECT</sub><br/><br/>
-            A Python bot for turning question content into interactive Telegram quizzes.
-            <br/><br/><sub>Python · Telegram Bot API</sub>
-          </td>
-        </tr>
-      </table>
-      <h3><code>03 / ENGINEERING INTERESTS</code></h3>
-      <ul>
-        <li><b>Web:</b> interface development, full-stack applications, APIs, database design, and technical SEO.</li>
-        <li><b>Systems:</b> Android application behavior, ADB, Frida, and reverse-engineering workflows.</li>
-        <li><b>Networks:</b> MikroTik RouterOS, VLANs, hotspot systems, routing, and diagnostics.</li>
-        <li><b>Research:</b> Python, computer vision, machine learning experiments, and 3D interaction.</li>
-      </ul>
+    <td width="66%" valign="top">
+      <h3>02 / ENGINEERING TOOLKIT</h3>
+      **Web:** Next.js · React · TypeScript · JavaScript · Tailwind CSS · Node.js
+
+      **Backend & Data:** Python · C# · Java · PostgreSQL · MySQL · Oracle · Prisma
+
+      **Systems:** Android · ADB · Frida · Linux · MikroTik RouterOS
+
+      **Research:** MediaPipe · PyTorch · Computer Vision · Three.js
+
+      <br/>
+
+      <h3>03 / WHAT I WORK ON</h3>
+      - Building responsive web products, dashboards, and database-backed workflows
+      - Investigating Android application behavior and software internals
+      - Designing and troubleshooting MikroTik hotspot and network systems
+      - Collecting, cleaning, and structuring data for analysis
     </td>
   </tr>
 </table>
 
 ---
 
-<h3 align="center"><code>04 / TECHNOLOGY MAP</code></h3>
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,nodejs,python,cs,java,flutter,postgres,mysql,prisma,linux,git,android" alt="Technology stack" />
-</div>
+## 04 / SELECTED PROJECTS
 
-<h3 align="center"><code>05 / GITHUB ACTIVITY</code></h3>
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AHMEDDAGHEM&show_icons=true&hide_border=true&bg_color=06110B&title_color=55E98A&text_color=C5D8CB&icon_color=55E98A&rank_icon=github" alt="GitHub profile statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AHMEDDAGHEM&layout=compact&hide_border=true&bg_color=06110B&title_color=55E98A&text_color=C5D8CB" alt="Most used programming languages" />
-</div>
+A curated view of practical work across web engineering, network systems, data pipelines, and desktop software.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/AHMEDDAGHEM/SignVerse-3D"><img src="./assets/projects/signverse.svg" width="100%" alt="SignVerse 3D project card"/></a>
+      **SignVerse 3D**<br/>
+      Arabic and Yemeni sign-language translation research with computer vision and a 3D avatar.<br/>
+      <sub>Academic project · Source repository is private</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/AHMEDDAGHEM/WifiCardsProWeb"><img src="./assets/projects/wificards.svg" width="100%" alt="WiFi Cards Pro project card"/></a>
+      **WiFi Cards Pro**<br/>
+      MikroTik NOC and admin platform for routers, cards, sales, debts, PPP, and VLANs.<br/>
+      <sub>Next.js · TypeScript · Prisma · SQLite</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/AHMEDDAGHEM/ReliefWeb-Data-Pipeline"><img src="./assets/projects/reliefweb.svg" width="100%" alt="ReliefWeb data pipeline project card"/></a>
+      **ReliefWeb Data Pipeline**<br/>
+      Educational data workflow from web scraping through JSON, SQL, and preprocessing.<br/>
+      <sub>Python · JSON · SQLite · Jupyter</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/AHMEDDAGHEM/Wikipedia-Arabic-Scraping"><img src="./assets/projects/wikipedia.svg" width="100%" alt="Arabic Wikipedia scraping project card"/></a>
+      **Arabic Wikipedia Scraping**<br/>
+      Data collection, cleaning, quality reports, and CSV/JSON export.<br/>
+      <sub>Python · Web Scraping · Data Processing</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/AHMEDDAGHEM/StudentDB-WinForms"><img src="./assets/projects/studentdb.svg" width="100%" alt="StudentDB project card"/></a>
+      **StudentDB**<br/>
+      Desktop system for student records, courses, enrollment, audit logs, and reports.<br/>
+      <sub>C# · WinForms</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/AHMEDDAGHEM/StudentManagement-Cpp-CSharp"><img src="./assets/projects/studentmgmt.svg" width="100%" alt="Student management project card"/></a>
+      **Student Management System**<br/>
+      Data structures and algorithms in C++ connected to a C# desktop interface.<br/>
+      <sub>C++ · C# · Data Structures</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://alghanimiclean.com"><img src="./assets/projects/alghanim.svg" width="100%" alt="Al-Ghanimi project card"/></a>
+      **Al-Ghanimi Platform**<br/>
+      Live business website with CMS workflows and technical SEO.<br/>
+      <sub>Next.js · TypeScript · PostgreSQL · Prisma</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://www.shathaclean.com"><img src="./assets/projects/shatha.svg" width="100%" alt="Shatha Al-Ghaid project card"/></a>
+      **Shatha Al-Ghaid**<br/>
+      Live corporate services platform with content management and SEO-focused pages.<br/>
+      <sub>Next.js · TypeScript · PostgreSQL · Prisma</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/AHMEDDAGHEM/al-oustoura-hotspot"><img src="./assets/projects/hotspot.svg" width="100%" alt="MikroTik hotspot project card"/></a>
+      **Al-Oustoura Hotspot**<br/>
+      Configurable MikroTik portal with offline assets and subscriber workflows.<br/>
+      <sub>RouterOS · HTML · CSS · JavaScript</sub>
+    </td>
+  </tr>
+</table>
+
+## 05 / ADDITIONAL WORK
+
+- [C++ OpenSSL AES](https://github.com/AHMEDDAGHEM/Cpp-OpenSSL-AES) — practical AES encryption and decryption example using OpenSSL.
+- [Hulool & Tamayuz](https://github.com/AHMEDDAGHEM/bariq-facade-cleaning) — business website and admin platform for facade-cleaning services; source repository is private.
+- [Telegram Quiz Bot](https://github.com/AHMEDDAGHEM/bot) — converts formatted questions into interactive Telegram quizzes.
+- [More repositories](https://github.com/AHMEDDAGHEM?tab=repositories) — explore the rest of my work.
+
+---
 
 <div align="center">
-  <sub><code>AHMEDDAGHEM // KEEP BUILDING · KEEP INVESTIGATING · KEEP LEARNING</code></sub>
+  <sub><code>AHMEDDAGHEM · WEB ENGINEERING · SYSTEMS · RESEARCH</code></sub>
 </div>
